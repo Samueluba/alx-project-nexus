@@ -1,6 +1,6 @@
 # campuspoll - Secure Campus Election Platform
 
-CampusVote is a secure and user-friendly digital polling and voting platform designed to modernize campus elections for universities, colleges, and departmental associations. Built as a full-stack application, the platform simulates real-world electronic voting workflows — from authentication and candidate management to ballot casting and live result tracking.
+Campuspoll is a secure and user-friendly digital polling and voting platform designed to modernize campus elections for universities, colleges, and departmental associations. Built as a full-stack application, the platform simulates real-world electronic voting workflows — from authentication and candidate management to ballot casting and live result tracking.
 
 ## 🚀 Features
 
@@ -68,7 +68,7 @@ CampusVote is a secure and user-friendly digital polling and voting platform des
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Cintoma123/alx-project-nexus.git
+git clone https://github.com/Samueluba/alx-project-nexus.git
 cd alx-project-nexus/frontend-ui
 ```
 
