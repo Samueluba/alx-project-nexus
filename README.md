@@ -1,9 +1,4 @@
-# CampusVote - Secure Campus Election Platform
-
-![CampusVote Logo](https://img.shields.io/badge/CampusVote-Electronic--Voting-blue?style=for-the-badge&logo=vote&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-15.0+-000000?style=flat&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-3178C6?style=flat&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.0+-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+# campuspoll - Secure Campus Election Platform
 
 CampusVote is a secure and user-friendly digital polling and voting platform designed to modernize campus elections for universities, colleges, and departmental associations. Built as a full-stack application, the platform simulates real-world electronic voting workflows — from authentication and candidate management to ballot casting and live result tracking.
 
@@ -181,66 +176,4 @@ npm run test:coverage # Generate test coverage report
 - **Audit Logging**: Complete audit trail of all actions
 - **Data Encryption**: Sensitive data encrypted at rest and in transit
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-### Development Guidelines
-- Follow TypeScript best practices
-- Write meaningful commit messages
-- Add tests for new features
-- Update documentation as needed
-- Follow the existing code style
-
-## 📈 Roadmap
-
-### Phase 1: Core Features (Current)
-- ✅ Basic authentication system
-- ✅ Election and candidate management
-- ✅ Voting functionality
-- ✅ Real-time results display
-- ✅ Responsive UI/UX
-
-### Phase 2: Backend Integration
-- 🔄 Django REST Framework API
-- 🔄 Database integration (PostgreSQL)
-- 🔄 JWT authentication backend
-- 🔄 Email verification system
-
-### Phase 3: Advanced Features
-- 🔄 Multi-election support
-- 🔄 Advanced analytics and reporting
-- 🔄 Mobile app development
-- 🔄 Integration with student information systems
-
-### Phase 4: DevOps & Production
-- 🔄 Docker containerization
-- 🔄 CI/CD pipeline setup
-- 🔄 Cloud deployment (AWS/GCP)
-- 🔄 Monitoring and logging
-
-## 📞 Support & Contact
-
-For questions, bug reports, or feature requests, please:
-- Open an issue on GitHub
-- Contact the development team
-- Check the documentation
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- Built with Next.js and Tailwind CSS
-- Icons from Heroicons
-- Charts and analytics components
-- University community for inspiration and feedback
-
----
-
-**CampusVote** - Democratizing campus elections through secure, transparent, and accessible digital voting technology. 🗳️✨
+ 
